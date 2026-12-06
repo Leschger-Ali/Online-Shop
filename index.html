@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <h1>Online Shop (IndexDB)</h1>
+            <p class="muted">Interactive e-commerce storefront with persistent cart state powered by IndexedDB.</p>
+        </header>
+
+        <main class="main">
+
+            <section class="products">
+                <h2> <span class="product-logo"> 🛍 </span> Products</h2>
+                <div id="product-list" class="product-list">
+                    <article class="product-item">
+                        <h3>Valentino Born in Roma Intense</h3>
+                        <img src="./imgs/valentino.jpg" alt="Valentino perfume bottle" class="product-image">
+                        <p class="muted">Rich and warm evening fragrance blending deep amber notes with aromatic spices
+                            and a bold
+                            woody finish.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>94.99€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>Adidas Samba Classic</h3>
+                        <img src="./imgs/adidas.jpg" alt="Adidas Samba sneakers" class="product-image">
+                        <p class="muted">Timeless low-top sneakers with white leather, green accents, and a durable gum
+                            sole for
+                            everyday comfort.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>109.99€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>AirPods Max</h3>
+                        <img src="./imgs/airpod max.jpg" alt="AirPods Max headphones" class="product-image">
+                        <p class="muted">Over-ear wireless headphones with active noise cancellation, breathable knit
+                            mesh, and rich
+                            studio sound.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>479.00€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>AirPods Pro</h3>
+                        <img src="./imgs/airpod.jpg" alt="AirPods Pro earbuds" class="product-image">
+                        <p class="muted">Compact wireless earbuds featuring smart noise control, clear call quality, and
+                            a
+                            pocket-friendly charging case.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>229.00€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>Fast Detangling Hair Balm</h3>
+                        <img src="./imgs/fast.jpg" alt="Fast detangling styling care bottle" class="product-image">
+                        <p class="muted">Lightweight conditioning care designed to smooth tangles, soften hair strands,
+                            and make daily
+                            styling easier.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>24.50€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>iPhone Pro</h3>
+                        <img src="./imgs/iphone.jpg" alt="Smartphone with triple camera system" class="product-image">
+                        <p class="muted">Sleek smartphone equipped with a multi-lens camera system, sharp display, and
+                            fast everyday
+                            performance.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>1099.00€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>MacBook Pro Laptop</h3>
+                        <img src="./imgs/laptop.jpg" alt="Silver aluminum laptop" class="product-image">
+                        <p class="muted">Slim aluminum notebook built for smooth multitasking, creative workflows, and
+                            reliable
+                            battery life on the go.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span> 1499.00€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>Wireless Magic Mouse</h3>
+                        <img src="./imgs/maus.jpg" alt="Wireless white computer mouse" class="product-image">
+                        <p class="muted">Minimalist wireless mouse with a smooth touch surface and low-profile shape for
+                            clean desk
+                            setups.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>79.00€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>Nivea Night Cream</h3>
+                        <img src="./imgs/nivea.jpg" alt="Nivea Night cream jar" class="product-image">
+                        <p class="muted">Nourishing overnight moisturizer formulated to replenish skin hydration and
+                            leave a soft feel
+                            by morning.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>8.99€</span>
+                            <button class="add-buttons"> Add to Basket</button>
+                        </footer>
+                    </article>
+
+                    <article class="product-item">
+                        <h3>Olaplex No. 3 Hair Perfector</h3>
+                        <img src="./imgs/olaplex.jpg" alt="Olaplex No. 3 hair treatment bottle" class="product-image">
+                        <p class="muted">Weekly pre-shampoo hair treatment that helps strengthen bonds, reduce breakage,
+                            and restore
+                            shine.</p>
+                        <footer class="product-footer">
+                            <span class="product-price"><span class="price-logo">🏷️</span>29.99€</span>
+                            <button class="add-buttons">Add to Basket</button>
+                        </footer>
+                    </article>
+                </div>
+
+            </section>
+
+            <section class="basket">
+                <h2>🧺 Basket</h2>
+                <div id="basket-list" class="basket-list">
+
+                    <div class="basket-item">
+                        <div class="item-info">
+                            <h3>Adidas Samba Classic</h3>
+                            <p class="muted">109.99€ * 1 = 109.99€</p>
+                            <button class="remove-buttons">🗑 Remove</button>
+                        </div>
+                        <div class="item-count">
+                            <button class="add-buttons circle-button"><span class="plus-icon">−</span></button>
+                            <span>1</span>
+                            <button class="add-buttons circle-button"><span class="plus-icon">+</span></button>
+                        </div>
+                    </div>
+
+                    <div class="basket-item">
+                        <div class="item-info">
+                            <h3>Adidas Samba Classic</h3>
+                            <p class="muted">109.99€ * 1 = 109.99€</p>
+                            <button class="remove-buttons">🗑 Remove</button>
+                        </div>
+                        <div class="item-count">
+                            <button class="add-buttons circle-button"><span class="plus-icon">−</span></button>
+                            <span>1</span>
+                            <button class="add-buttons circle-button"><span class="plus-icon">+</span></button>
+                        </div>
+                    </div>
+
+                    <div class="basket-item">
+                        <div class="item-info">
+                            <h3>Adidas Samba Classic</h3>
+                            <p class="muted">109.99€ * 1 = 109.99€</p>
+                            <button class="remove-buttons">🗑 Remove</button>
+                        </div>
+                        <div class="item-count">
+                            <button class="add-buttons circle-button"><span class="plus-icon">−</span></button>
+                            <span>1</span>
+                            <button class="add-buttons circle-button"><span class="plus-icon">+</span></button>
+                        </div>
+                    </div>
+
+                    <div class="basket-item">
+                        <div class="item-info">
+                            <h3>Adidas Samba Classic</h3>
+                            <p class="muted">109.99€ * 1 = 109.99€</p>
+                            <button class="remove-buttons">🗑 Remove</button>
+                        </div>
+                        <div class="item-count">
+                            <button class="add-buttons circle-button"><span class="plus-icon">−</span></button>
+                            <span>1</span>
+                            <button class="add-buttons circle-button"><span class="plus-icon">+</span></button>
+                        </div>
+                    </div>
+
+                    <div class="basket-item">
+                        <div class="item-info">
+                            <h3>Adidas Samba Classic</h3>
+                            <p class="muted">109.99€ * 1 = 109.99€</p>
+                            <button class="remove-buttons">🗑 Remove</button>
+                        </div>
+                        <div class="item-count">
+                            <button class="add-buttons circle-button"><span class="plus-icon">−</span></button>
+                            <span>1</span>
+                            <button class="add-buttons circle-button"><span class="plus-icon">+</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="basket-total">
+                    <span>Total:</span>
+                    <span class="product-price total-price" id="basket-total">0.00€</span>
+                </div>
+
+                <div class="basket-buttons">
+                    <button class="clear-buttons" id="clear-basket">🗑 Clear Basket</button>
+                    <button class="add-buttons" id="checkout">Checkout →</button>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+
+</body>
+
+</html>
+
+<!-- 
+
+✕   ✖   🗑
+
+✓   ✔   ✅
+
+🧺
+
+➕ / ➖
+
+📦
+📥
+📭
+
+🏷️
+
+🛍
+
+ →
+-->

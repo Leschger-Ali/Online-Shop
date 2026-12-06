@@ -1,0 +1,252 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-body: hsl(229, 84%, 5%);
+    --bg-basket: hsl(224, 71%, 4%);
+    --bg-basket-item: hsl(225, 60%, 8%);
+    --bg-clear: hsl(0, 72%, 51%);
+    --bg-clear-hover: hsl(0, 74%, 42%);
+    --bg-button: hsl(221, 83%, 53%);
+    --bg-button-hover: hsl(224, 76%, 48%);
+    --bg-back-button: hsl(220, 9%, 46%);
+    --bg-back-button-hover: hsl(215, 14%, 34%);
+
+    --border: hsl(220, 18%, 29%);
+
+    --text-primary: hsl(210, 20%, 98%);
+    --text-muted: hsl(218, 11%, 65%);
+    --text-prise: hsl(142, 71%, 45%);
+    --text-remove: hsl(0, 94%, 82%);
+
+    --text-product-logo: hsl(237, 97%, 77%);
+
+}
+
+html,
+body {
+    height: 100%;
+    font-size: clamp(14px, 0.5vw + 12px, 18px);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-primary);
+}
+
+.muted {
+    color: var(--text-muted);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 90%;
+    margin: 4rem auto;
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;
+    gap: 1rem;
+    width: 100%;
+
+
+}
+
+.basket {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: var(--bg-basket);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+
+    position: sticky;
+    top: 2rem;
+    align-self: start;
+}
+
+.basket-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.product-price {
+    color: var(--text-prise);
+    font-weight: bold;
+}
+
+.clear-buttons {
+    background-color: var(--bg-clear);
+    color: var(--text-primary);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: box-shadow 0.25s ease-in-out, transform 0.25s ease-in-out, filter 0.25s ease-in-out;
+}
+
+.clear-buttons:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px hsla(225, 100%, 65%, 0.35);
+    filter: brightness(1.06);
+}
+
+.add-buttons {
+    background-color: var(--bg-button);
+    color: var(--text-primary);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: box-shadow 0.25s ease-in-out, transform 0.25s ease-in-out, filter 0.25s ease-in-out;
+}
+
+.circle-button {
+    border-radius: 50%;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-buttons:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px hsla(225, 100%, 65%, 0.35);
+    filter: brightness(1.06);
+}
+
+
+.basket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-height: 800px;
+    overflow-y: auto;
+    padding-right: 0.25rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+}
+
+h2 {
+    font-weight: 500;
+}
+
+.product-logo {
+    font-size: 3rem;
+    color: var(--text-product-logo);
+}
+
+.price-logo {
+    font-size: 1.5rem;
+    color: var(--text-product-logo);
+}
+
+.products {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border-right: 1px solid var(--border);
+
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+    margin-right: 0.5rem;
+}
+
+.product-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+}
+
+.product-image {
+    display: block;
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: auto;
+    padding-top: 0.5rem;
+}
+
+.remove-buttons {
+    color: var(--text-remove);
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: transparent;
+    text-align: left;
+    margin-top: 0.25rem;
+}
+
+.plus-icon {
+    color: var(--text-primary);
+    font-weight: 500;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.total-price {
+    font-size: 2rem;
+}
+
+.basket-item {
+    background-color: var(--bg-basket-item);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+}
+
+.item-count {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.basket-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5em;
+
+}
