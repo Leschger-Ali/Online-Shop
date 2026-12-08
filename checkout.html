@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <div class="header-info">
+                <h2>Checkout</h2>
+                <p class="muted">
+                    Review your basket items stored in IndexedDB
+                </p>
+            </div>
+
+            <button class="back-to-shop" type="button">
+                ⬅ Back to Shop
+            </button>
+        </div>
+
+        <section class="table">
+
+            <h3>🧺 Basket Summary</h3>
+
+            <table class="checkout-table">
+
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+
+                <tbody id="checkoutItems">
+                    <tr class="empty-row">
+                        <td colspan="4">Basket is empty.</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total Amount:</td>
+                        <td id="checkoutTotal">$0.00</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+            <div class="checkout-actions">
+
+                <button id="clearBasket" class="clear-buttons" type="button">
+                    🗑 Clear Basket
+                </button>
+
+                <button id="confirmOrder" class="add-buttons" type="button" disabled>
+                    ✅ Confirm Order
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <span>● Database opened.</span>
+            <span>Basket stored in IndexedDB</span>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
